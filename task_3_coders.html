@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="az">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex və Grid Nümunə</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Header bölümü - Flex -->
+    <header class="header">
+        <div class="logo">Mənim Saytım</div>
+        <nav class="nav">
+            <a href="#ana">Ana Səhifə</a>
+            <a href="#haqqimizda">Haqqımızda</a>
+            <a href="#xidmetler">Xidmətlər</a>
+            <a href="#elaqe">Əlaqə</a>
+        </nav>
+    </header>
+
+    <!-- Main Container - Grid -->
+    <div class="container">
+        <!-- Hero bölümü -->
+        <section class="hero">
+            <h1>Müasir Web Dizayn</h1>
+            <p>Bu səhifə müasir web texnologiyaları istifadə edir</p>
+        </section>
+
+        <!-- Sol Sidebar - Flex -->
+        <aside class="sidebar">
+            <h3>Menyu</h3>
+            <nav class="sidebar-menu">
+                <a href="#" onclick="showContent('Ana səhifə məlumatları')">Ana Səhifə</a>
+                <a href="#" onclick="showContent('Haqqımızda səhifəsi')">Haqqımızda</a>
+                <a href="#" onclick="showContent('Xidmətlər siyahısı')">Xidmətlər</a>
+                <a href="#" onclick="showContent('Əlaqə məlumatları')">Əlaqə</a>
+                <a href="#" onclick="showContent('Yeniliklər və xəbərlər')">Yeniliklər</a>
+            </nav>
+        </aside>
+
+        <!-- Əsas Məzmun -->
+        <main class="main">
+            <h2>Əsas Məzmun</h2>
+            <p id="main-content">Bu səhifə müasir web dizayn texnologiyaları istifadə edərək yaradılmışdır. Sol menyudan
+                seçimlər edərək məzmunu dəyişə bilərsiniz.</p>
+
+            <!-- Kartlar - Flex -->
+            <div class="cards">
+                <div class="card">
+                    <h4>Responsive</h4>
+                    <p>Bütün cihazlar üçün</p>
+                </div>
+                <div class="card">
+                    <h4>Modern</h4>
+                    <p>Yeni texnologiyalar</p>
+                </div>
+                <div class="card">
+                    <h4>İnteraktiv</h4>
+                    <p>İstifadəçi dostu</p>
+                </div>
+            </div>
+
+            <!-- Əlavə məlumat -->
+            <h3>Əlavə Məlumatlar</h3>
+            <p>Bu hissədə əlavə məzmun və məlumatlar yerləşdirilə bilər. Səhifənin interaktiv hissəsi üçün istifadə
+                edilir.</p>
+        </main>
+
+        <!-- Sağ Aside -->
+        <aside class="aside">
+            <h3>Texnoloji Yeniliklər</h3>
+            <div class="news-item">
+                <h5>Web Dizayn Trendləri</h5>
+                <p>Yeni web dizayn yanaşmaları haqqında məlumat</p>
+            </div>
+            <div class="news-item">
+                <h5>Müasir Texnologiyalar</h5>
+                <p>2024-cü ildə populyar olan texnoloji həllər</p>
+            </div>
+            <div class="news-item">
+                <h5>Responsive Dizayn</h5>
+                <p>Mobil cihazlar üçün optimizasiya metodları</p>
+            </div>
+        </aside>
+
+        <!-- Footer - Flex -->
+        <footer class="footer">
+            <div class="footer-content">
+                <p>&copy; 2024 Mənim Saytım. Bütün hüquqlar qorunur.</p>
+                <nav class="footer-links">
+                    <a href="#">Qaydalar</a>
+                    <a href="#">Məxfilik</a>
+                    <a href="#">Dəstək</a>
+                </nav>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        // Sadə məzmun dəyişdirmə funksiyası
+        function showContent(content) {
+            document.getElementById('main-content').textContent = content + ' seçildi. Bu hissədə müvafiq məlumatlar göstərilir.';
+        }
+    </script>
+</body>
+
+</html>
